@@ -27,9 +27,6 @@ class Solution:
         returnList = electronicsList + groceryList + pharmacyList + restaurantList
         return returnList
 
-c = ["pBXoMqBU0_aMgc9F8dy6TaSzza3KjSJFjxZa_NuyMjzEBR7fJNwpGHh7lzuoZvQeEUeo6YumHmIOjjchXlzSVa4ItdyDOImQgm","P8rIIUl35MW8yrqRbO0N_IITptYOxz9tOCbPL6d1aIF_hM2sapaDtUzNpmAZRmJQB1WgjLh8bdYADuSRSU21OzttUkq73qiA66","aFWkYookQlHYMXzhVGxbnrXIl1810ws3qHtketHSECHqJoktWXVZGc6ZyeOuzA_VL9zFL9znpIHwbkwJF2bOPQqsz3_0PYgETJ"]
-b = ["pharmacy","invalid","pharmacy"]
-a = [True,True,True]
 
 sol = Solution()
 print(sol.validateCoupons(c,b,a))
